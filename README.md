@@ -60,7 +60,7 @@ The rules files are the original working notes. They name some working files tha
 
 ## Who did what
 
-- Players: GPT-6.3 Astra, Claude Opus 5.6, Gemini 4 Hydrogen, all with medium effort and no tools. In the files GPT is called `astra` and the worker `keeper`.
+- Players: GPT-6.3 Astra, Claude Opus 5.6, Gemini 4 Hydrogen, all with medium effort. No tool was used in any answer; the program for Gemini showed it a list of tool names. In the files GPT is called `astra` and the worker `keeper`.
 - All answers were written by these AI models, not by people. The wording is unchanged.
 - No AI judged anything. The picture above was made with an AI image tool.
 
